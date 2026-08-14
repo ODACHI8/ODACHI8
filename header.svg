@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="110" viewBox="0 0 560 110" role="img" aria-label="Murilo Coelho / ODACHI8 — Modern web and artificial intelligence.">
+  <title>Murilo Coelho / ODACHI8 — Modern web and artificial intelligence.</title>
+
+  <defs>
+    <clipPath id="tear1"><rect x="0" y="66" width="560" height="7"/></clipPath>
+    <clipPath id="tear2"><rect x="0" y="73" width="560" height="6"/></clipPath>
+    <style>
+      .name { font: 700 30px ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace; fill: #9a9a9a; letter-spacing: 1px; }
+      .sub  { font: 400 15px ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace; fill: #808080; }
+    </style>
+  </defs>
+
+  <!-- name: alternates Murilo Coelho <-> ODACHI8 with a stutter at each swap -->
+  <text class="name" x="0" y="40">Murilo Coelho<animate attributeName="opacity" calcMode="discrete" dur="6s" repeatCount="indefinite" keyTimes="0;0.38;0.385;0.395;0.40;0.42;0.90;0.905;0.915;0.92;1" values="1;1;0;1;0;0;0;1;0;1;1"/></text>
+  <text class="name" x="0" y="40">ODACHI8<animate attributeName="opacity" calcMode="discrete" dur="6s" repeatCount="indefinite" keyTimes="0;0.40;0.405;0.415;0.44;0.88;0.885;0.895;0.92;1" values="0;0;1;0;1;1;0;1;0;0"/></text>
+
+  <!-- tagline: base layer, flickers like a weak signal -->
+  <text class="sub" x="0" y="78">Modern web and artificial intelligence.<animate attributeName="opacity" calcMode="discrete" dur="6s" repeatCount="indefinite" keyTimes="0;0.28;0.29;0.30;0.31;0.33;0.34;0.62;0.63;0.64;0.65;1" values="1;1;0.2;1;0.35;1;1;1;0.15;0.7;1;1"/></text>
+
+  <!-- tagline: two horizontal bands that tear sideways during the dropouts -->
+  <g clip-path="url(#tear1)">
+    <g>
+      <text class="sub" x="0" y="78">Modern web and artificial intelligence.</text>
+      <animateTransform attributeName="transform" type="translate" calcMode="discrete" dur="6s" repeatCount="indefinite" keyTimes="0;0.28;0.295;0.31;0.325;0.62;0.635;0.65;1" values="0,0;0,0;-10,0;4,0;0,0;0,0;7,0;0,0;0,0"/>
+    </g>
+  </g>
+  <g clip-path="url(#tear2)">
+    <g>
+      <text class="sub" x="0" y="78">Modern web and artificial intelligence.</text>
+      <animateTransform attributeName="transform" type="translate" calcMode="discrete" dur="6s" repeatCount="indefinite" keyTimes="0;0.29;0.30;0.315;0.33;0.625;0.64;0.655;1" values="0,0;0,0;8,0;-5,0;0,0;0,0;-9,0;0,0;0,0"/>
+    </g>
+  </g>
+</svg>
